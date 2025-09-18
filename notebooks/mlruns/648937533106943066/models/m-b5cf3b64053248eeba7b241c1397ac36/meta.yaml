@@ -1,0 +1,10 @@
+artifact_location: file:///c:/Users/Ezio/Desktop/customer_churn_ml/notebooks/mlruns/648937533106943066/models/m-b5cf3b64053248eeba7b241c1397ac36/artifacts
+creation_timestamp: 1758100850800
+experiment_id: '648937533106943066'
+last_updated_timestamp: 1758100854772
+model_id: m-b5cf3b64053248eeba7b241c1397ac36
+model_type: null
+name: random_forest
+source_run_id: cad220c1668946398272df68befd455d
+status: 2
+status_message: null

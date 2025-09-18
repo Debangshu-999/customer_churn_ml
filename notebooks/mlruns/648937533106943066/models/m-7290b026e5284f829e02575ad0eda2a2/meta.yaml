@@ -1,0 +1,10 @@
+artifact_location: file:///c:/Users/Ezio/Desktop/customer_churn_ml/notebooks/mlruns/648937533106943066/models/m-7290b026e5284f829e02575ad0eda2a2/artifacts
+creation_timestamp: 1758091049898
+experiment_id: '648937533106943066'
+last_updated_timestamp: 1758091053538
+model_id: m-7290b026e5284f829e02575ad0eda2a2
+model_type: null
+name: lightgbm
+source_run_id: ac5792fedd7a4b67aa571dfe527ccd65
+status: 2
+status_message: null

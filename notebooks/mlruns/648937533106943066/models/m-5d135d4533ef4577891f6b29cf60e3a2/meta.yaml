@@ -1,0 +1,10 @@
+artifact_location: file:///c:/Users/Ezio/Desktop/customer_churn_ml/notebooks/mlruns/648937533106943066/models/m-5d135d4533ef4577891f6b29cf60e3a2/artifacts
+creation_timestamp: 1758090461575
+experiment_id: '648937533106943066'
+last_updated_timestamp: 1758090466927
+model_id: m-5d135d4533ef4577891f6b29cf60e3a2
+model_type: null
+name: logistic_regression
+source_run_id: 7653123842564eae977263484f0765e9
+status: 2
+status_message: null

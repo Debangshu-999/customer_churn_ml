@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/Ezio/Desktop/customer_churn_ml/notebooks/mlruns/648937533106943066/ac5792fedd7a4b67aa571dfe527ccd65/artifacts
+end_time: 1758091053551
+entry_point_name: ''
+experiment_id: '648937533106943066'
+lifecycle_stage: active
+run_id: ac5792fedd7a4b67aa571dfe527ccd65
+run_name: lightgbm
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758090985865
+status: 3
+tags: []
+user_id: Ezio

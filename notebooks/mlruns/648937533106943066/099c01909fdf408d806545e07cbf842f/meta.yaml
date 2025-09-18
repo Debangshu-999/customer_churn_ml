@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/Ezio/Desktop/customer_churn_ml/notebooks/mlruns/648937533106943066/099c01909fdf408d806545e07cbf842f/artifacts
+end_time: 1758100935457
+entry_point_name: ''
+experiment_id: '648937533106943066'
+lifecycle_stage: active
+run_id: 099c01909fdf408d806545e07cbf842f
+run_name: Multi_Model_Training_20250917_144908
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758100748481
+status: 3
+tags: []
+user_id: Ezio

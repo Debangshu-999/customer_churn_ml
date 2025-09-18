@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/Ezio/Desktop/customer_churn_ml/notebooks/mlruns/648937533106943066/24528bce8ce94ce0b927c1210320975e/artifacts
+end_time: 1758100892951
+entry_point_name: ''
+experiment_id: '648937533106943066'
+lifecycle_stage: active
+run_id: 24528bce8ce94ce0b927c1210320975e
+run_name: xgboost
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758100889091
+status: 3
+tags: []
+user_id: Ezio

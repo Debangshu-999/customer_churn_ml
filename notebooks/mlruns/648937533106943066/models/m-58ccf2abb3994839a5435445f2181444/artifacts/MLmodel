@@ -1,0 +1,22 @@
+artifact_path: file:///c:/Users/Ezio/Desktop/customer_churn_ml/notebooks/mlruns/648937533106943066/models/m-58ccf2abb3994839a5435445f2181444/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.13.7
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.7.2
+mlflow_version: 3.3.2
+model_id: m-58ccf2abb3994839a5435445f2181444
+model_size_bytes: 119208
+model_uuid: m-58ccf2abb3994839a5435445f2181444
+prompts: null
+run_id: 24528bce8ce94ce0b927c1210320975e
+utc_time_created: '2025-09-17 09:21:29.355497'

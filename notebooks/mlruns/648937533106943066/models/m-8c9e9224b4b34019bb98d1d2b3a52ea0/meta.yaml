@@ -1,0 +1,10 @@
+artifact_location: file:///c:/Users/Ezio/Desktop/customer_churn_ml/notebooks/mlruns/648937533106943066/models/m-8c9e9224b4b34019bb98d1d2b3a52ea0/artifacts
+creation_timestamp: 1758100095373
+experiment_id: '648937533106943066'
+last_updated_timestamp: 1758100098994
+model_id: m-8c9e9224b4b34019bb98d1d2b3a52ea0
+model_type: null
+name: xgboost
+source_run_id: 61c7dc6db3a646eda75000a1d744f7c4
+status: 2
+status_message: null

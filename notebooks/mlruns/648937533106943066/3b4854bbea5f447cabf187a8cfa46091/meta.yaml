@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/Ezio/Desktop/customer_churn_ml/notebooks/mlruns/648937533106943066/3b4854bbea5f447cabf187a8cfa46091/artifacts
+end_time: 1758099981010
+entry_point_name: ''
+experiment_id: '648937533106943066'
+lifecycle_stage: active
+run_id: 3b4854bbea5f447cabf187a8cfa46091
+run_name: logistic_regression
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758099977058
+status: 3
+tags: []
+user_id: Ezio
